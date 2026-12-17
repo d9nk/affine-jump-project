@@ -11,7 +11,7 @@ Kurbatov Daniil, Kuznetsov Georgiy, Gusev Dmitriy
 **Reproduction**
 
 - The authors' option file is no longer online. We read all 87 options of 2 November 1993 from the scan of Figures 1-3. 22 points appear in two figures, and their two readings differ by 0.017 volatility points.
-- Table I comes back from these points: MSE 0.0126 / 0.0072 / 0.0042 against 0.0124 / 0.0071 / 0.0041, and 23 of 26 printed numbers within 10 %. The other three are jump parameters of SVJJ along which the objective is flat.
+- Table I comes back from these points: MSE 0.0126 / 0.0072 / 0.0042 against 0.0124 / 0.0071 / 0.0041, and 23 of 26 printed numbers within 10 %. The other three belong to SVJJ (rho, the mean variance jump and the jump slope); the objective is flat along the jump slope.
 - Every printed column is our optimum up to rounding: moved only within the rounding of their digits, the parameters of the paper reach MSE 0.0126 / 0.0072 / 0.0042.
 - The pricer is checked four ways: Runge-Kutta, simulation, two different inversion formulas, and the three prices that Broadie and Kaya (2006) publish for the same parameters.
 
